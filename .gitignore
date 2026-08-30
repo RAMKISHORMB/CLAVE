@@ -1,0 +1,16 @@
+venv/ 
+backend/venv/ 
+.env 
+*.pyc 
+__pycache__/ 
+mobile/.dart_tool/ 
+mobile/build/ 
+robot_simulation/__pycache__/ 
+
+
+backend/Dataset/
+backend/yolo11n.pt
+backend/yolo11n-cls.pt
+backend/runs/
+backend/train/
+backend/models/
