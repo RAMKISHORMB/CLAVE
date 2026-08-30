@@ -14,3 +14,4 @@ backend/yolo11n-cls.pt
 backend/runs/
 backend/train/
 backend/models/
+.vercel
