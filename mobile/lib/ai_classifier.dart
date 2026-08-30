@@ -27,9 +27,8 @@ class _AIClassifierPageState extends State<AIClassifierPage>
   // FASTAPI BACKEND
   // ============================================================
 
-  static const String apiUrl =
-      'http://127.0.0.1:8000/predict';
-
+static const String apiUrl =
+    'https://medical-waste-ai-robotics.onrender.com/predict';
   // ============================================================
   // CAMERA
   // ============================================================
