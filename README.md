@@ -1,3 +1,10 @@
+# CLAVE — Autonomous Mobile Robot (AMR)
+
+### AI-Based Medical Waste Detection, Intelligent Navigation & Autonomous Collection
+
+**CLAVE** is an Autonomous Mobile Robot (AMR) project designed for smart
+healthcare waste management, combining computer vision, intelligent
+decision-making, and autonomous collection workflows.
 <div align="center">
   <img src="docs/assets/clave-banner.svg" alt="CLAVE — Intelligent Medical Waste Management" width="100%" />
 
