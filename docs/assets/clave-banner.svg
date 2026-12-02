@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+<title id="title">CLAVE — Intelligent Medical Waste Management</title><desc id="desc">Dark navy technical banner with teal circuit lines and a stylized autonomous mobile robot illustration.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#10283a"/></linearGradient>
+ <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#25d9c2"/><stop offset="1" stop-color="#3c83f6"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="34"/></filter>
+</defs>
+<rect width="1600" height="520" rx="28" fill="url(#bg)"/>
+<circle cx="1310" cy="240" r="180" fill="#1bcbb8" opacity=".12" filter="url(#blur)"/>
+<g stroke="#2dd4bf" stroke-opacity=".24" fill="none" stroke-width="2"><path d="M0 420H350L410 360H590"/><path d="M1100 60h160l60 60h280"/><path d="M1180 450h120l55-55h245"/><circle cx="350" cy="420" r="5" fill="#2dd4bf"/><circle cx="1100" cy="60" r="5" fill="#2dd4bf"/></g>
+<g transform="translate(1040 92)">
+ <path d="M80 300h350l-30 34H110z" fill="#06101b" stroke="#2dd4bf" stroke-width="3"/>
+ <rect x="110" y="130" width="290" height="165" rx="28" fill="#132b3c" stroke="#39d9c6" stroke-width="4"/>
+ <rect x="155" y="95" width="200" height="62" rx="18" fill="#0b1b2b" stroke="#3c83f6" stroke-width="3"/>
+ <rect x="190" y="111" width="130" height="28" rx="8" fill="#1ed7c2" opacity=".85"/>
+ <circle cx="180" cy="210" r="18" fill="#2dd4bf"/><circle cx="330" cy="210" r="18" fill="#2dd4bf"/>
+ <path d="M205 258h100" stroke="#7dd3fc" stroke-width="8" stroke-linecap="round"/>
+ <circle cx="145" cy="326" r="34" fill="#08111d" stroke="#6b8799" stroke-width="8"/><circle cx="365" cy="326" r="34" fill="#08111d" stroke="#6b8799" stroke-width="8"/>
+ <path d="M255 95V60h90" stroke="#2dd4bf" stroke-width="4" fill="none"/><circle cx="350" cy="60" r="8" fill="#2dd4bf"/>
+ <path d="M90 170H40v-35" stroke="#3c83f6" stroke-width="3" fill="none"/><circle cx="40" cy="130" r="7" fill="#3c83f6"/>
+</g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="105" y="115" fill="#5eead4" font-size="22" font-weight="700" letter-spacing="7">AUTONOMOUS SYSTEMS / MEDTECH</text>
+ <text x="98" y="250" fill="#f4fbff" font-size="112" font-weight="800" letter-spacing="5">CLAVE</text>
+ <rect x="105" y="282" width="115" height="6" rx="3" fill="url(#glow)"/>
+ <text x="105" y="345" fill="#d5e6ef" font-size="34" font-weight="600">Intelligent Medical Waste Management</text>
+ <text x="105" y="400" fill="#8faebf" font-size="22">Computer vision  ·  Mission logic  ·  Robot simulation</text>
+ <text x="105" y="470" fill="#4f7184" font-size="16" letter-spacing="3">ENGINEERING PROTOTYPE / 2026</text>
+</g>
+</svg>
